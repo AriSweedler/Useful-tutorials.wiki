@@ -3,7 +3,7 @@
 ## What do I mean by "reading stack"?
 * You know what a [stack](https://en.wikipedia.org/wiki/Stack_(abstract_data_type)) is by now. If you don't, then push "stack" onto your reading stack by opening that link in a new tab. Read until you know what a stack is, and then close the tab and continue reading this page.
 * Having a reading stack is useful, and will make reading the rest of the article WAY easier.
-* If you don't know something that the guide is talking about, like how to use a specific tool that the guide mentions, (like google's [Portuguese to English](https://translate.google.com/#en/pt/%3A)) translator), then push it onto the stack, learn said piece of information, and tudo será muito mais fácil.
+* If you don't know something that the guide is talking about, like how to use a specific tool that the guide mentions, (like google's [Portuguese to English](https://translate.google.com/#en/pt/%3A%29) translator), then push it onto the stack, learn said piece of information, and tudo será muito mais fácil.
 * **Always push unknown [TLA](https://github.com/AriSweedler/Useful-tutorials/wiki/TLA)s that the author of the guide frequently uses onto the stack.**
     * Stop reading the original article at the TLA, read about it, pop it, and then continue reading the original article
 
