@@ -4,14 +4,14 @@
 * You know what a [stack](https://en.wikipedia.org/wiki/Stack_(abstract_data_type)) is by now. If you don't, then push "stack" onto your reading stack by opening that link in a new tab. Read until you know what a stack is, and then close the tab and continue reading this page.
 * Having a reading stack is useful, and will make reading the rest of the article WAY easier.
 * If you don't know something that the guide is talking about, like how to use a specific tool that the guide mentions, (like google's [Portuguese to English](https://translate.google.com/#en/pt/%3A%29) translator), then push it onto the stack, learn said piece of information, and *tudo será muito mais fácil*.
-* **Always push unknown [TLA](https://github.com/AriSweedler/Useful-tutorials/wiki/TLA)s that the author of the guide frequently uses onto the stack.**
-    * Stop reading the original article at the TLA, read about it, pop it, and then continue reading the original article
+* **Always push unknown [TLA](https://github.com/AriSweedler/Useful-tutorials/wiki/TLA)s that the author of the guide frequently uses onto your reading stack.**
 
 ## Why a "reading stack"?
 * If instead of linking to other resources and forcing the reader to keep a stack, I simply [in-lined](https://en.wikipedia.org/wiki/Inline_function#Example) all the information I thought was necessary, then readers would be forced to sift through either redundant or needlessly-complicated information. By letting the reader digest information on his own terms, both the author and the reader gain freedoms
     * The author can focus on what he believes is important: he doesn't have to worry about educating a reader about redundant details OR dumbing his writing down to a less experienced audience
     * The reader can absorb information as he wishes. AND, if you don't like the explanation that an author links to, you can simple look up an answer somewhere else
-    * If the author doesn't provide a link to his complicated piece of pre-required knowledge, then the reader obviously has to find his own resources.
+* If the author doesn't provide a link to his complicated piece of pre-required knowledge, then the reader obviously has to find his own resources.
+    * It's better to be able to speak someone's language and know how the TLAs all fit together before trying to understand them.
 
 
 ## Afterthought
