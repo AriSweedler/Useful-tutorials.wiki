@@ -10,6 +10,7 @@ It's quite simple, really. There's only two maxims:
 * If you see something you think to be worthless, then that's because you don't understand it (or it's history). The object is the way it is because:
     * It's cheaper, faster, or better than alternatives in ways that you're not seeing or taking into account
     * It's older, and it was a necessary or contemporarily logical step in the advancement of technology
+    * The company was better for some reason. Advertisements, ability to execute, location, logistics, etc.
     * The creator had reasons that you don't know of yet.
 * Always explore the links at the bottom of *good* guides! If they put in the time to make such a good guide then they've put in the time to give you good resources
 
