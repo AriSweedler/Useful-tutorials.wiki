@@ -1,4 +1,4 @@
-# everything is made for a reason:
+# Everything is made for a reason:
 This is a philosophy that lends itself to a few pieces of advice.
 
 ## The philosphy
