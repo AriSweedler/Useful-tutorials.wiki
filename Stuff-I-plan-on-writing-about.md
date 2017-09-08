@@ -1,4 +1,9 @@
-Everything in the "Save to resources" bookmark bar belongs somewhere in this tutorial. I wonder what I'll have to do in order to display downloaded videos.
+# To-do list
+Entries will be removed when their pages are written. At least one page per week. Loss aversion states that's a bad goal so I will reevaluate or fail to motivate better.
+
+Everything in the "Save to resources" bookmark bar belongs somewhere in this tutorial. When writing a page I'll check to see if it has a resource. If there's residual stuff I'll add to the to-do.
+
+I wonder what I'll have to do in order to display downloaded videos.
 
 # Mainframes and stuff like that
 * Batch programming
